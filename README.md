@@ -1,16 +1,9 @@
-# randomcolor_dart
+# Random Colour UI
 
-A new Flutter project.
+**Type:** Practice · Flutter experiment
 
-## Getting Started
+A small Flutter experiment with animated colour blocks and navigation between positions.
 
-This project is a starting point for a Flutter application.
+## Where to start
 
-A few resources to get you started if this is your first Flutter project:
-
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+The example lives in [lib/main.dart](lib/main.dart). It is an isolated UI experiment, not a product or a deployed site.
