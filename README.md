@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="screenshots/hero-banner.svg" alt="PulseStep — Flutter Motion Lab" width="100%" />
+</p>
+
 # PulseStep (`Dummy.ran`)
 
 An interactive Flutter animated step indicator and color motion lab with live Dart snippet export.
